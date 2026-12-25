@@ -1,0 +1,40 @@
+{
+  "0": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 89.0
+  },
+  "1": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 64.0
+  },
+  "accuracy": 1.0,
+  "macro avg": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 153.0
+  },
+  "weighted avg": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 153.0
+  },
+  "source": "SYNTHETIC DEMO DATA (not real-world performance)",
+  "n_train": 609,
+  "n_test": 153,
+  "confusion_matrix": [
+    [
+      89,
+      0
+    ],
+    [
+      0,
+      64
+    ]
+  ]
+}
